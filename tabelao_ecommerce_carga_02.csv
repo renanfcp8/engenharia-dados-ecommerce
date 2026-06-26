@@ -1,0 +1,71 @@
+﻿id_venda,data,ano,mes,cliente_id,cliente_nome,regiao,produto_id,produto,categoria,custo_unitario,preco_unitario,quantidade,observacao_carga
+10,2024-01-04,2024,1,16,Cliente 15,Nordeste,6,Headset,Acessórios,300,486.23,1.0,ID de venda ja existente - nao deve duplicar
+22,2024-01-04,2024,1,3,Cliente 2,Norte,6,Headset,Acessórios,300,463.57,1.0,ID de venda ja existente - nao deve duplicar
+35,2024-01-08,2024,1,46,Cliente 42,Sul,2,Mouse,Acessórios,50,76.53,1.0,ID de venda ja existente - nao deve duplicar
+48,2024-01-15,2024,1,1,Cliente 49,Nordeste,2,Mouse,Acessórios,50,82.74,3.0,ID de venda ja existente - nao deve duplicar
+60,2024-01-14,2024,1,14,Cliente 49,Sudeste,6,Headset,Acessórios,300,416.68,3.0,ID de venda ja existente - nao deve duplicar
+75,2024-01-03,2024,1,55,Cliente 23,Sudeste,1,Notebook Pro,Tecnologia,2500,3245.9,4.0,ID de venda ja existente - nao deve duplicar
+90,2024-01-24,2024,1,60,Cliente 25,Norte,1,Notebook Pro,Moveis,2500,3795.29,4.0,ID de venda ja existente - nao deve duplicar
+105,2024-01-10,2024,1,46,Cliente 5,Norte,5,Cadeira Gamer RGB,Móveis,1350,2077.21,3.0,ID de venda ja existente - nao deve duplicar
+130,2024-01-08,2024,1,55,Cliente 15,Norte,6,Headset,Acessórios,300,522.78,3.0,ID de venda ja existente - nao deve duplicar
+155,2024-01-09,2024,1,24,Cliente 11,norte,4,Monitor,Tecnologia,900,1411.06,4.0,ID de venda ja existente - nao deve duplicar
+401,2024-01-14,2024,1,10,Cliente 22,Nordeste,6,Headset,Acessórios,300,501.33,3.0,Nova venda - deve ser inserida
+402,2024-01-30,2024,1,29,Cliente 42,Norte,3,Teclado Mecânico,Acessórios,180,254.15,4.0,Nova venda - deve ser inserida
+403,2024-02-22,2024,2,52,Cliente 35,Norte,4,Monitor,Tecnologia,900,1559.72,1.0,Nova venda - deve ser inserida
+404,2024-02-28,2024,2,41,Cliente 28,Sul,4,Monitor,Tecnologia,900,1598.24,,Nova venda - deve ser inserida
+405,2024-02-26,2024,2,18,Cliente 32,Sudeste,7,Webcam Full HD,Acessórios,220,293.86,4.0,Nova venda - deve ser inserida
+406,2024-02-27,2024,2,29,Cliente 18,Sul,7,Webcam Full HD,Acessórios,220,327.72,5.0,Nova venda - deve ser inserida
+407,2024-02-18,2024,2,20,Cliente 21,Sul,2,Mouse,Acessórios,50,88.33,1.0,Nova venda - deve ser inserida
+408,2024-01-25,2024,1,60,Cliente 68,Sudeste,2,Mouse,Acessórios,50,80.38,4.0,Nova venda - deve ser inserida
+409,2024-02-13,2024,2,69,Cliente 35,Sudeste,1,Notebook Pro,Tecnologia,2500,4147.57,1.0,Nova venda - deve ser inserida
+410,2024-01-19,2024,1,1,Cliente 34,Nordeste,2,Mouse,Acessórios,50,67.24,4.0,Nova venda - deve ser inserida
+411,2024-02-25,2024,2,65,Cliente 26,Nordeste,2,Mouse,Acessórios,50,87.75,3.0,Nova venda - deve ser inserida
+412,2024-02-18,2024,2,68,Cliente 1,Sudeste,6,Headset,Acessórios,300,472.09,2.0,Nova venda - deve ser inserida
+413,2024-01-02,2024,1,40,Cliente 31,Norte,8,Suporte para Notebook,Acessórios,90,162.67,,Nova venda - deve ser inserida
+414,2024-02-26,2024,2,11,Cliente 63,Norte,4,Monitor,Tecnologia,900,1636.35,5.0,Nova venda - deve ser inserida
+415,2024-01-09,2024,1,22,Cliente 34,,3,Teclado Mecânico,Acessórios,180,327.26,4.0,Nova venda - deve ser inserida
+416,2024-02-29,2024,2,26,Cliente 40,Sul,4,Monitor,Tecnologia,900,1532.84,5.0,Nova venda - deve ser inserida
+417,2024-01-29,2024,1,32,Cliente 29,Norte,6,Headset,Acessórios,300,456.27,5.0,Nova venda - deve ser inserida
+418,2024-01-02,2024,1,29,Cliente 1,Norte,6,Headset,Acessórios,300,474.71,5.0,Nova venda - deve ser inserida
+419,2024-01-15,2024,1,43,Cliente 10,Nordeste,1,Notebook Pro,Tecnologia,2500,4483.13,,Nova venda - deve ser inserida
+420,2024-02-12,2024,2,17,Cliente 61,Nordeste,5,Cadeira Gamer RGB,Móveis,1350,1861.03,4.0,Nova venda - deve ser inserida
+421,2024-02-21,2024,2,13,Cliente 56,Sudeste,8,Suporte para Notebook,Acessórios,90,122.78,4.0,Nova venda - deve ser inserida
+422,2024-01-27,2024,1,7,Cliente 13,Norte,7,Webcam Full HD,Acessórios,220,389.03,4.0,Nova venda - deve ser inserida
+423,2024-02-16,2024,2,14,Cliente 32,Nordeste,7,Webcam Full HD,Acessórios,220,380.68,3.0,Nova venda - deve ser inserida
+424,2024-02-04,2024,2,24,Cliente 36,Sul,4,Monitor,Tecnologia,900,1200.7,4.0,Nova venda - deve ser inserida
+425,2024-02-25,2024,2,13,Cliente 7,Norte,4,Monitor,Tecnologia,900,1364.29,1.0,Nova venda - deve ser inserida
+426,2024-02-29,2024,2,63,Cliente 62,Nordeste,2,Mouse,Acessórios,50,67.49,2.0,Nova venda - deve ser inserida
+427,2024-02-27,2024,2,1,Cliente 50,Sudeste,7,Webcam Full HD,Acessórios,220,296.73,1.0,Nova venda - deve ser inserida
+428,2024-01-19,2024,1,63,Cliente 20,Nordeste,8,Suporte para Notebook,Acessórios,90,150.12,4.0,Nova venda - deve ser inserida
+429,2024-01-14,2024,1,70,Cliente 8,Sudeste,5,Cadeira Gamer RGB,Móveis,1350,2156.64,1.0,Nova venda - deve ser inserida
+430,2024-01-04,2024,1,68,Cliente 21,Norte,1,Notebook Pro,Tecnologia,2500,3840.18,5.0,Nova venda - deve ser inserida
+431,2024-02-24,2024,2,9,Cliente 31,Sul,2,Mouse,Acessórios,50,64.56,2.0,Nova venda - deve ser inserida
+432,2024-02-26,2024,2,6,Cliente 11,Sul,2,Mouse,Acessórios,50,69.89,5.0,Nova venda - deve ser inserida
+433,2024-02-29,2024,2,41,Cliente 31,Sudeste,6,Headset,Acessórios,300,411.77,3.0,Nova venda - deve ser inserida
+434,2024-01-09,2024,1,10,Cliente 2,Sul,7,Webcam Full HD,Acessórios,220,335.35,3.0,Nova venda - deve ser inserida
+435,2024-01-05,2024,1,34,Cliente 17,Sudeste,2,Mouse,Acessórios,50,68.89,5.0,Nova venda - deve ser inserida
+436,2024-02-26,2024,2,21,Cliente 57,Sudeste,2,Mouse,Acessórios,50,73.59,2.0,Nova venda - deve ser inserida
+437,2024-02-12,2024,2,14,Cliente 18,Sudeste,1,Notebook Pro,Tecnologia,2500,3574.07,5.0,Nova venda - deve ser inserida
+438,2024-02-26,2024,2,20,Cliente 35,Sudeste,2,Mouse,Acessórios,50,84.77,1.0,Nova venda - deve ser inserida
+439,2024-02-15,2024,2,34,Cliente 65,Sul,4,Monitor,Tecnologia,900,1234.94,3.0,Nova venda - deve ser inserida
+440,2024-02-27,2024,2,55,Cliente 36,,5,Cadeira Gamer RGB,Móveis,1350,1762.26,1.0,Nova venda - deve ser inserida
+441,2024-01-22,2024,1,34,Cliente 21,Sul,1,Notebook Pro,Tecnologia,2500,4080.67,2.0,Nova venda - deve ser inserida
+442,2024-02-05,2024,2,20,Cliente 70,Norte,7,Webcam Full HD,Acessórios,220,289.77,1.0,Nova venda - deve ser inserida
+443,2024-02-07,2024,2,17,Cliente 6,Sudeste,6,Headset,Acessórios,300,401.66,5.0,Nova venda - deve ser inserida
+444,2024-02-27,2024,2,27,Cliente 32,sudeste,6,Headset,Acessórios,300,536.81,1.0,Nova venda - deve ser inserida
+445,2024-02-19,2024,2,53,Cliente 20,Nordeste,6,Headset,Acessórios,300,534.14,,Nova venda - deve ser inserida
+446,2024-02-21,2024,2,4,Cliente 23,Sudeste,3,Teclado Mecânico,Acessórios,180,320.19,2.0,Nova venda - deve ser inserida
+447,2024-02-21,2024,2,14,Cliente 49,Norte,7,Webcam Full HD,Acessórios,220,310.22,2.0,Nova venda - deve ser inserida
+448,2024-01-15,2024,1,59,Cliente 45,Sudeste,8,Suporte para Notebook,Acessórios,90,156.6,2.0,Nova venda - deve ser inserida
+449,2024-01-15,2024,1,52,Cliente 43,sudeste,4,Monitor,Tecnologia,900,1481.42,1.0,Nova venda - deve ser inserida
+450,2024-02-19,2024,2,66,Cliente 52,Sudeste,2,Mouse,Acessorios,50,73.03,3.0,Nova venda - deve ser inserida
+451,2024-01-08,2024,1,34,Cliente 5,Norte,1,Notebook Pro,Tecnologia,2500,3392.85,3.0,Nova venda - deve ser inserida
+452,2024-01-23,2024,1,66,Cliente 15,Sul,7,Webcam Full HD,Acessórios,220,332.6,3.0,Nova venda - deve ser inserida
+453,2024-01-17,2024,1,1,Cliente 67,Nordeste,4,Monitor,Tecnologia,900,1507.74,1.0,Nova venda - deve ser inserida
+454,2024-01-28,2024,1,43,Cliente 41,sudeste,6,Headset,Acessórios,300,545.8,1.0,Nova venda - deve ser inserida
+455,2024-02-02,2024,2,42,Cliente 52,Sudeste,5,Cadeira Gamer RGB,Móveis,1350,2227.68,3.0,Nova venda - deve ser inserida
+456,2024-01-13,2024,1,49,Cliente 23,Sudeste,3,Teclado Mecânico,Acessórios,180,296.81,4.0,Nova venda - deve ser inserida
+457,2024-02-05,2024,2,27,Cliente 56,Sudeste,7,Webcam Full HD,Acessorios,220,315.11,1.0,Nova venda - deve ser inserida
+458,2024-01-29,2024,1,66,Cliente 61,Nordeste,8,Suporte para Notebook,Acessórios,90,148.98,4.0,Nova venda - deve ser inserida
+459,2024-01-19,2024,1,43,Cliente 12,Nordeste,2,Mouse,Acessórios,50,82.42,5.0,Nova venda - deve ser inserida
+460,2024-01-15,2024,1,6,Cliente 32,Sul,5,Cadeira Gamer RGB,Móveis,1350,1806.86,2.0,Nova venda - deve ser inserida

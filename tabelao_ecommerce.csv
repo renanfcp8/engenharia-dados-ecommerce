@@ -1,0 +1,401 @@
+id_venda,data,ano,mes,cliente_id,cliente_nome,regiao,produto,categoria,custo_unitario,preco_unitario,quantidade
+1,2023-06-15,2023,6,39,Cliente 46,Nordeste,Teclado,Acessorios,120,198.43,4.0
+2,,2023,4,52,cliente 31,Norte,Monitor,Tecnologia,900,1446.49,2.0
+3,2023-02-26,2023,2,22,cliente 44,Nordeste,Monitor,Tecnologia,900,1144.69,4.0
+4,2023-10-14,2023,10,55,cliente 23,Sul,Mouse,Acessórios,50,89.58,
+5,2023-04-06,2023,4,16,Cliente 53,Norte,Teclado,Acessorios,120,211.2,3.0
+6,2023-10-13,2023,10,46,Cliente 6,Norte,Notebook,Tecnologia,2500,3750.38,
+7,2023-10-26,2023,10,9,Cliente 50,Nordeste,Cadeira Gamer,Moveis,1200,1985.12,4.0
+8,2023-01-14,2023,1,45,Cliente 47,Norte,Mouse,Acessórios,50,60.17,
+9,,2023,9,46,cliente 38,Norte,Notebook,Tecnologia,2500,4461.3,
+10,2023-09-09,2023,9,34,Cliente 30,Sul,Mouse,Acessórios,50,88.87,5.0
+11,,2023,1,55,Cliente 34,Sudeste,Mouse,Acessórios,50,86.09,
+12,,2023,6,29,Cliente 47,,Monitor,Tecnologia,900,1501.41,
+13,,2023,8,38,Cliente 59,Nordeste,Headset,Acessórios,300,382.57,2.0
+14,2023-12-23,2023,12,1,Cliente 47,Norte,Cadeira Gamer,Moveis,1200,1673.69,1.0
+15,2023-01-08,2023,1,46,Cliente 22,Norte,Cadeira Gamer,Moveis,1200,1707.55,
+16,,2023,8,34,cliente 39,Nordeste,Headset,Acessórios,300,381.59,5.0
+17,,2023,6,52,cliente 39,Sudeste,Mouse,Acessórios,50,71.51,1.0
+18,2023-08-19,2023,8,23,Cliente 44,,Teclado,Acessorios,120,185.99,5.0
+19,2023-10-23,2023,10,45,cliente 48,Sudeste,Notebook,Tecnologia,2500,3543.25,
+20,2023-08-18,2023,8,22,Cliente 14,Sul,Cadeira Gamer,Moveis,1200,1482.55,2.0
+21,2023-02-22,2023,2,55,cliente 1,Sul,Headset,Acessórios,300,399.59,
+22,,2023,12,11,Cliente 12,Sudeste,Teclado,Acessorios,120,151.83,
+23,2023-09-03,2023,9,1,Cliente 35,Norte,Monitor,Tecnologia,900,1288.88,
+24,,2023,1,50,cliente 60,Nordeste,Mouse,Acessórios,50,69.29,3.0
+25,,2023,7,30,Cliente 30,,Teclado,Acessorios,120,213.57,
+26,2023-06-08,2023,6,60,Cliente 17,sudeste,Mouse,Acessórios,50,69.75,1.0
+27,,2023,12,48,cliente 26,,Teclado,Acessorios,120,191.11,
+28,2023-05-19,2023,5,3,Cliente 16,Norte,Teclado,Acessorios,120,145.67,2.0
+29,,2023,10,22,Cliente 17,sudeste,Mouse,Acessórios,50,85.8,3.0
+30,,2023,5,51,Cliente 1,,Headset,Acessórios,300,512.0,
+31,2023-07-16,2023,7,49,cliente 1,,Headset,Acessórios,300,450.4,2.0
+32,,2023,7,49,cliente 41,,Headset,Acessórios,300,474.98,
+33,2023-12-02,2023,12,38,Cliente 13,sudeste,Teclado,Acessorios,120,150.98,
+34,2023-12-24,2023,12,28,Cliente 7,Nordeste,Cadeira Gamer,Moveis,1200,1749.21,
+35,,2023,5,2,Cliente 27,sudeste,Cadeira Gamer,Moveis,1200,1737.13,
+36,2023-03-18,2023,3,24,Cliente 46,sudeste,Monitor,Tecnologia,900,1177.12,
+37,2023-06-02,2023,6,11,cliente 48,Nordeste,Notebook,Tecnologia,2500,4143.08,
+38,2023-03-08,2023,3,21,Cliente 33,Norte,Notebook,Tecnologia,2500,3184.36,
+39,,2023,3,34,Cliente 22,Sul,Teclado,Acessorios,120,203.55,4.0
+40,2023-01-28,2023,1,25,Cliente 40,sudeste,Monitor,Tecnologia,900,1089.47,2.0
+41,2023-02-25,2023,2,23,cliente 35,Sudeste,Headset,Acessórios,300,360.98,
+42,,2023,6,10,cliente 18,sudeste,Notebook,Tecnologia,2500,3789.36,5.0
+43,2023-09-24,2023,9,45,Cliente 57,Sudeste,Cadeira Gamer,Moveis,1200,1967.46,2.0
+44,2023-07-13,2023,7,57,cliente 56,Nordeste,Mouse,Acessórios,50,65.56,1.0
+45,2023-03-06,2023,3,4,Cliente 25,Nordeste,Headset,Acessórios,300,431.93,
+46,2023-05-02,2023,5,27,Cliente 30,Nordeste,Mouse,Acessórios,50,61.38,1.0
+47,,2023,1,53,Cliente 42,Nordeste,Monitor,Tecnologia,900,1512.96,2.0
+48,,2023,8,56,cliente 46,Sul,Notebook,Tecnologia,2500,4257.86,3.0
+49,,2023,8,28,cliente 54,Nordeste,Cadeira Gamer,Moveis,1200,1898.53,
+50,2023-01-31,2023,1,60,cliente 60,Sudeste,Monitor,Tecnologia,900,1265.35,3.0
+51,2023-09-20,2023,9,38,cliente 41,Sudeste,Monitor,Tecnologia,900,1248.59,
+52,,2023,8,35,Cliente 58,Nordeste,Headset,Acessórios,300,453.17,2.0
+53,2023-01-28,2023,1,33,Cliente 27,Nordeste,Notebook,Tecnologia,2500,3793.74,2.0
+54,2023-03-16,2023,3,2,Cliente 30,Sul,Headset,Acessórios,300,379.45,
+55,2023-09-04,2023,9,35,Cliente 50,,Notebook,Tecnologia,2500,3306.86,
+56,2023-09-09,2023,9,11,cliente 22,,Mouse,Acessórios,50,87.24,
+57,,2023,5,6,Cliente 53,Sul,Headset,Acessórios,300,452.71,2.0
+58,,2023,12,13,Cliente 39,,Cadeira Gamer,Moveis,1200,1745.9,5.0
+59,,2023,10,32,cliente 49,sudeste,Mouse,Acessórios,50,79.55,
+60,2023-05-25,2023,5,39,Cliente 44,Sudeste,Teclado,Acessorios,120,144.48,4.0
+61,2023-09-22,2023,9,25,cliente 28,,Cadeira Gamer,Moveis,1200,1552.92,
+62,2023-01-04,2023,1,26,cliente 9,Nordeste,Monitor,Tecnologia,900,1246.14,
+63,,2023,6,51,Cliente 53,Sul,Mouse,Acessórios,50,63.74,1.0
+64,2023-11-23,2023,11,17,Cliente 23,Sudeste,Monitor,Tecnologia,900,1371.3,3.0
+65,,2023,1,29,cliente 44,Norte,Mouse,Acessórios,50,82.32,2.0
+66,,2023,11,3,cliente 30,Sul,Cadeira Gamer,Moveis,1200,1673.46,4.0
+67,2023-02-14,2023,2,42,cliente 43,Sul,Notebook,Tecnologia,2500,3908.68,
+68,2023-06-11,2023,6,7,cliente 11,Nordeste,Teclado,Acessorios,120,180.69,2.0
+69,2023-11-14,2023,11,31,Cliente 20,Sul,Cadeira Gamer,Moveis,1200,2053.21,4.0
+70,,2023,9,12,cliente 57,sudeste,Teclado,Acessorios,120,153.7,
+71,2023-04-09,2023,4,55,cliente 55,Sudeste,Monitor,Tecnologia,900,1233.19,
+72,2023-04-06,2023,4,18,Cliente 42,Sudeste,Notebook,Tecnologia,2500,3589.8,2.0
+73,2023-05-29,2023,5,23,cliente 41,Sul,Notebook,Tecnologia,2500,4177.52,3.0
+74,,2023,12,12,cliente 12,Sudeste,Teclado,Acessorios,120,157.43,4.0
+75,,2023,9,57,cliente 57,Norte,Notebook,Tecnologia,2500,3772.12,
+76,2023-04-27,2023,4,12,Cliente 32,Sul,Cadeira Gamer,Moveis,1200,1878.54,
+77,,2023,6,31,cliente 23,Sudeste,Monitor,Tecnologia,900,1232.41,1.0
+78,,2023,8,57,Cliente 31,sudeste,Teclado,Acessorios,120,208.68,
+79,2023-12-13,2023,12,1,Cliente 23,Norte,Mouse,Acessórios,50,81.21,1.0
+80,2023-10-28,2023,10,48,cliente 11,Nordeste,Notebook,Tecnologia,2500,4171.03,5.0
+81,,2023,11,51,Cliente 21,Nordeste,Teclado,Acessorios,120,154.25,5.0
+82,2023-07-04,2023,7,32,cliente 11,,Monitor,Tecnologia,900,1316.77,1.0
+83,,2023,6,20,Cliente 45,Nordeste,Mouse,Acessórios,50,80.89,4.0
+84,,2023,5,20,Cliente 34,Sudeste,Mouse,Acessórios,50,77.26,5.0
+85,,2023,8,11,Cliente 42,Nordeste,Cadeira Gamer,Moveis,1200,1634.32,
+86,2023-03-12,2023,3,45,cliente 17,Sudeste,Teclado,Acessorios,120,200.8,1.0
+87,2023-12-17,2023,12,23,cliente 57,,Teclado,Acessorios,120,151.0,5.0
+88,2023-12-12,2023,12,55,Cliente 36,,Notebook,Tecnologia,2500,3163.72,
+89,2023-05-15,2023,5,4,Cliente 38,Sudeste,Monitor,Tecnologia,900,1352.29,2.0
+90,,2023,2,36,Cliente 9,,Monitor,Tecnologia,900,1542.49,4.0
+91,2023-01-05,2023,1,5,cliente 5,Nordeste,Headset,Acessórios,300,386.72,5.0
+92,2023-10-25,2023,10,16,cliente 36,Norte,Headset,Acessórios,300,522.33,
+93,2023-02-18,2023,2,59,cliente 55,Nordeste,Teclado,Acessorios,120,187.99,
+94,2023-09-30,2023,9,17,cliente 30,sudeste,Monitor,Tecnologia,900,1309.46,5.0
+95,2023-04-05,2023,4,42,Cliente 59,Norte,Teclado,Acessorios,120,210.8,
+96,,2023,11,12,cliente 21,Sul,Cadeira Gamer,Moveis,1200,1716.42,
+97,,2023,8,53,cliente 2,Norte,Monitor,Tecnologia,900,1278.2,
+98,2023-05-23,2023,5,39,cliente 30,Norte,Cadeira Gamer,Moveis,1200,2134.97,
+99,,2023,10,26,Cliente 45,sudeste,Teclado,Acessorios,120,186.24,
+100,,2023,4,43,Cliente 59,Nordeste,Mouse,Acessórios,50,87.75,
+101,,2023,8,2,Cliente 39,Norte,Mouse,Acessórios,50,81.66,2.0
+102,,2023,7,23,cliente 54,Sul,Teclado,Acessorios,120,182.19,4.0
+103,2023-03-30,2023,3,10,cliente 35,Nordeste,Teclado,Acessorios,120,202.47,2.0
+104,,2023,1,2,cliente 36,sudeste,Headset,Acessórios,300,505.15,
+105,,2023,7,2,Cliente 53,Norte,Cadeira Gamer,Moveis,1200,1719.24,3.0
+106,2023-10-25,2023,10,59,Cliente 41,sudeste,Notebook,Tecnologia,2500,3213.58,3.0
+107,,2023,4,44,cliente 44,Sul,Teclado,Acessorios,120,174.85,
+108,2023-02-25,2023,2,50,cliente 57,Sudeste,Mouse,Acessórios,50,74.49,
+109,2023-01-24,2023,1,53,Cliente 23,Sul,Cadeira Gamer,Moveis,1200,1904.34,
+110,,2023,7,28,cliente 27,sudeste,Teclado,Acessorios,120,200.14,
+111,,2023,11,35,Cliente 11,Sudeste,Mouse,Acessórios,50,68.37,1.0
+112,2023-07-02,2023,7,6,Cliente 16,,Monitor,Tecnologia,900,1432.19,5.0
+113,2023-10-03,2023,10,54,Cliente 18,sudeste,Teclado,Acessorios,120,178.03,
+114,2023-07-08,2023,7,26,Cliente 34,Nordeste,Cadeira Gamer,Moveis,1200,1592.63,2.0
+115,,2023,6,36,cliente 16,sudeste,Teclado,Acessorios,120,173.78,5.0
+116,2023-05-10,2023,5,23,Cliente 36,Norte,Cadeira Gamer,Moveis,1200,1669.3,5.0
+117,2023-03-04,2023,3,53,Cliente 49,sudeste,Teclado,Acessorios,120,185.69,2.0
+118,2023-06-20,2023,6,27,Cliente 40,Nordeste,Mouse,Acessórios,50,83.37,
+119,,2023,1,50,Cliente 32,,Headset,Acessórios,300,401.88,
+120,,2023,9,14,cliente 22,Sul,Mouse,Acessórios,50,74.62,1.0
+121,,2023,10,53,Cliente 40,,Teclado,Acessorios,120,198.77,5.0
+122,2023-01-17,2023,1,30,cliente 16,,Cadeira Gamer,Moveis,1200,1838.49,5.0
+123,,2023,10,17,cliente 46,Sul,Mouse,Acessórios,50,68.28,2.0
+124,2023-01-29,2023,1,16,cliente 12,Nordeste,Notebook,Tecnologia,2500,3712.96,
+125,2023-06-05,2023,6,4,Cliente 13,sudeste,Monitor,Tecnologia,900,1396.04,5.0
+126,2023-10-16,2023,10,2,Cliente 3,Norte,Notebook,Tecnologia,2500,3692.65,1.0
+127,,2023,11,3,Cliente 24,sudeste,Notebook,Tecnologia,2500,3051.91,
+128,2023-08-14,2023,8,14,Cliente 36,sudeste,Notebook,Tecnologia,2500,3423.37,4.0
+129,,2023,11,21,Cliente 58,Nordeste,Headset,Acessórios,300,527.7,
+130,,2023,11,9,cliente 15,Sul,Teclado,Acessorios,120,199.76,1.0
+131,,2023,5,4,cliente 49,Sudeste,Mouse,Acessórios,50,84.56,4.0
+132,2023-08-05,2023,8,57,cliente 21,Norte,Teclado,Acessorios,120,208.38,4.0
+133,2023-02-02,2023,2,51,Cliente 25,Nordeste,Mouse,Acessórios,50,81.18,
+134,,2023,1,45,Cliente 17,Norte,Notebook,Tecnologia,2500,4162.67,5.0
+135,2023-01-28,2023,1,11,cliente 1,,Mouse,Acessórios,50,66.9,
+136,2023-11-10,2023,11,15,Cliente 52,sudeste,Monitor,Tecnologia,900,1557.13,
+137,,2023,10,36,Cliente 6,,Cadeira Gamer,Moveis,1200,1799.82,
+138,2023-08-21,2023,8,10,cliente 26,Norte,Monitor,Tecnologia,900,1377.28,3.0
+139,,2023,10,56,cliente 44,Norte,Notebook,Tecnologia,2500,4330.4,2.0
+140,2023-08-06,2023,8,56,cliente 6,Norte,Teclado,Acessorios,120,188.76,2.0
+141,2023-07-18,2023,7,51,cliente 22,,Teclado,Acessorios,120,197.72,
+142,,2023,5,55,cliente 35,Nordeste,Notebook,Tecnologia,2500,4046.29,
+143,2023-08-16,2023,8,60,Cliente 5,Sudeste,Mouse,Acessórios,50,85.23,
+144,,2023,11,52,cliente 25,Nordeste,Mouse,Acessórios,50,75.62,
+145,,2023,1,8,cliente 37,sudeste,Monitor,Tecnologia,900,1534.54,
+146,2023-12-06,2023,12,12,Cliente 26,Norte,Cadeira Gamer,Moveis,1200,1851.8,
+147,,2023,2,41,Cliente 9,Norte,Cadeira Gamer,Moveis,1200,2017.54,
+148,2023-01-12,2023,1,56,Cliente 32,Sudeste,Mouse,Acessórios,50,83.74,
+149,,2023,7,9,cliente 19,Nordeste,Notebook,Tecnologia,2500,3296.44,
+150,2023-06-08,2023,6,48,cliente 34,Norte,Notebook,Tecnologia,2500,3835.63,3.0
+151,2023-10-02,2023,10,60,cliente 55,Norte,Monitor,Tecnologia,900,1225.74,2.0
+152,2023-04-24,2023,4,43,Cliente 58,,Notebook,Tecnologia,2500,3035.34,
+153,2023-02-16,2023,2,29,cliente 6,Nordeste,Notebook,Tecnologia,2500,3923.21,3.0
+154,2023-03-27,2023,3,31,cliente 9,,Cadeira Gamer,Moveis,1200,1668.8,2.0
+155,,2023,5,32,cliente 27,Sudeste,Teclado,Acessorios,120,145.56,2.0
+156,,2023,10,59,cliente 59,sudeste,Teclado,Acessorios,120,204.06,2.0
+157,2023-05-07,2023,5,60,cliente 27,Nordeste,Mouse,Acessórios,50,63.77,
+158,,2023,6,45,Cliente 14,Norte,Teclado,Acessorios,120,154.83,1.0
+159,2023-04-22,2023,4,28,Cliente 22,Sudeste,Mouse,Acessórios,50,70.36,5.0
+160,,2023,5,36,Cliente 51,Norte,Mouse,Acessórios,50,79.75,1.0
+161,,2023,2,21,Cliente 38,sudeste,Mouse,Acessórios,50,84.91,3.0
+162,2023-09-22,2023,9,15,Cliente 29,,Mouse,Acessórios,50,68.81,
+163,2023-02-06,2023,2,19,cliente 16,sudeste,Cadeira Gamer,Moveis,1200,1941.21,3.0
+164,2023-08-10,2023,8,38,cliente 5,Sul,Mouse,Acessórios,50,87.69,5.0
+165,,2023,4,44,Cliente 25,,Headset,Acessórios,300,408.66,
+166,,2023,9,41,cliente 30,Sul,Teclado,Acessorios,120,146.23,
+167,,2023,11,14,Cliente 42,sudeste,Notebook,Tecnologia,2500,3091.96,
+168,,2023,10,27,Cliente 20,,Headset,Acessórios,300,487.52,4.0
+169,2023-07-05,2023,7,25,cliente 2,Sul,Monitor,Tecnologia,900,1430.64,
+170,,2023,9,4,cliente 52,sudeste,Teclado,Acessorios,120,210.28,
+171,2023-01-12,2023,1,27,Cliente 51,Nordeste,Teclado,Acessorios,120,160.78,3.0
+172,,2023,7,26,Cliente 36,Norte,Mouse,Acessórios,50,88.15,
+173,,2023,10,49,Cliente 47,Sul,Monitor,Tecnologia,900,1413.59,4.0
+174,2023-02-27,2023,2,32,cliente 19,Sudeste,Monitor,Tecnologia,900,1178.85,
+175,,2023,11,14,cliente 44,sudeste,Mouse,Acessórios,50,77.51,1.0
+176,,2023,4,33,Cliente 24,sudeste,Teclado,Acessorios,120,186.41,
+177,2023-04-18,2023,4,18,cliente 19,,Headset,Acessórios,300,360.93,
+178,2023-08-22,2023,8,26,cliente 50,Nordeste,Notebook,Tecnologia,2500,4113.71,
+179,2023-01-06,2023,1,55,cliente 6,Norte,Mouse,Acessórios,50,82.2,2.0
+180,2023-01-24,2023,1,44,Cliente 33,Norte,Mouse,Acessórios,50,73.04,
+181,,2023,5,54,Cliente 34,sudeste,Mouse,Acessórios,50,78.22,
+182,,2023,5,8,cliente 17,Nordeste,Monitor,Tecnologia,900,1521.93,
+183,,2023,6,20,cliente 1,,Mouse,Acessórios,50,71.73,
+184,,2023,5,59,Cliente 50,Sudeste,Mouse,Acessórios,50,79.12,
+185,2023-09-22,2023,9,58,Cliente 56,sudeste,Notebook,Tecnologia,2500,4135.01,4.0
+186,2023-06-16,2023,6,11,cliente 54,sudeste,Teclado,Acessorios,120,204.26,
+187,,2023,1,14,cliente 51,Nordeste,Monitor,Tecnologia,900,1591.22,
+188,,2023,1,1,cliente 57,Norte,Headset,Acessórios,300,437.34,
+189,,2023,11,25,Cliente 48,,Monitor,Tecnologia,900,1337.0,5.0
+190,2023-03-29,2023,3,2,Cliente 50,,Notebook,Tecnologia,2500,3201.5,
+191,2023-06-05,2023,6,6,cliente 44,Norte,Headset,Acessórios,300,427.52,5.0
+192,2023-12-13,2023,12,32,Cliente 8,Nordeste,Cadeira Gamer,Moveis,1200,2061.52,1.0
+193,,2023,7,3,Cliente 39,,Cadeira Gamer,Moveis,1200,2101.26,3.0
+194,2023-11-04,2023,11,55,Cliente 12,Norte,Notebook,Tecnologia,2500,4095.78,5.0
+195,2023-05-13,2023,5,46,cliente 1,sudeste,Monitor,Tecnologia,900,1417.38,
+196,2023-05-17,2023,5,25,cliente 37,Norte,Mouse,Acessórios,50,61.31,4.0
+197,,2023,5,33,Cliente 1,Norte,Headset,Acessórios,300,393.56,2.0
+198,2023-05-15,2023,5,31,cliente 37,Sudeste,Teclado,Acessorios,120,164.04,1.0
+199,2023-10-12,2023,10,21,Cliente 20,Sudeste,Mouse,Acessórios,50,65.36,
+200,2023-11-14,2023,11,57,cliente 18,Sudeste,Headset,Acessórios,300,440.93,3.0
+201,,2023,12,20,Cliente 23,,Notebook,Tecnologia,2500,3188.47,
+202,,2023,6,36,cliente 37,Sul,Monitor,Tecnologia,900,1403.25,5.0
+203,,2023,12,17,cliente 22,Nordeste,Notebook,Tecnologia,2500,3863.34,
+204,,2023,12,46,Cliente 33,Sudeste,Headset,Acessórios,300,423.64,
+205,,2023,12,8,Cliente 18,Sul,Notebook,Tecnologia,2500,3678.87,
+206,2023-02-03,2023,2,60,Cliente 41,Norte,Teclado,Acessorios,120,212.76,1.0
+207,,2023,8,27,Cliente 18,Sudeste,Mouse,Acessórios,50,79.98,2.0
+208,,2023,10,21,Cliente 12,sudeste,Monitor,Tecnologia,900,1309.35,
+209,2023-07-16,2023,7,32,Cliente 13,Sul,Teclado,Acessorios,120,156.61,
+210,,2023,1,13,cliente 14,,Cadeira Gamer,Moveis,1200,2072.88,2.0
+211,,2023,10,57,Cliente 54,sudeste,Notebook,Tecnologia,2500,3794.56,3.0
+212,,2023,4,31,Cliente 49,sudeste,Mouse,Acessórios,50,63.34,3.0
+213,2023-05-18,2023,5,30,cliente 32,Nordeste,Monitor,Tecnologia,900,1234.45,3.0
+214,2023-11-19,2023,11,36,Cliente 44,sudeste,Headset,Acessórios,300,484.8,3.0
+215,,2023,10,37,cliente 29,sudeste,Notebook,Tecnologia,2500,4187.51,2.0
+216,2023-07-17,2023,7,33,cliente 20,sudeste,Monitor,Tecnologia,900,1504.01,2.0
+217,2023-03-30,2023,3,9,Cliente 32,Nordeste,Headset,Acessórios,300,433.06,
+218,,2023,6,7,Cliente 30,sudeste,Headset,Acessórios,300,472.16,
+219,2023-09-17,2023,9,36,Cliente 13,Sudeste,Teclado,Acessorios,120,150.04,
+220,2023-05-20,2023,5,51,Cliente 8,,Teclado,Acessorios,120,210.37,2.0
+221,,2023,7,32,Cliente 42,sudeste,Mouse,Acessórios,50,87.31,4.0
+222,,2023,5,39,Cliente 48,Sudeste,Headset,Acessórios,300,479.42,
+223,2023-12-11,2023,12,35,cliente 36,sudeste,Headset,Acessórios,300,366.87,
+224,2023-06-05,2023,6,28,Cliente 32,,Teclado,Acessorios,120,145.6,
+225,,2023,5,51,cliente 42,sudeste,Headset,Acessórios,300,370.4,
+226,2023-04-28,2023,4,56,cliente 1,sudeste,Cadeira Gamer,Moveis,1200,1836.06,
+227,,2023,10,22,Cliente 25,Nordeste,Cadeira Gamer,Moveis,1200,1819.17,4.0
+228,2023-04-19,2023,4,53,cliente 11,Norte,Mouse,Acessórios,50,68.8,
+229,,2023,2,26,cliente 40,Nordeste,Teclado,Acessorios,120,179.8,2.0
+230,,2023,8,50,cliente 46,Sul,Cadeira Gamer,Moveis,1200,2098.35,4.0
+231,2023-11-09,2023,11,11,cliente 1,,Teclado,Acessorios,120,149.13,
+232,2023-06-29,2023,6,54,Cliente 43,Sudeste,Cadeira Gamer,Moveis,1200,1686.77,
+233,,2023,12,35,cliente 9,Sul,Monitor,Tecnologia,900,1516.55,4.0
+234,,2023,8,57,cliente 9,Nordeste,Notebook,Tecnologia,2500,4165.14,
+235,,2023,1,4,cliente 34,Sudeste,Notebook,Tecnologia,2500,3912.49,
+236,2023-08-07,2023,8,52,cliente 17,Sudeste,Monitor,Tecnologia,900,1318.28,
+237,,2023,5,18,Cliente 35,Nordeste,Teclado,Acessorios,120,167.27,5.0
+238,,2023,7,25,Cliente 40,sudeste,Notebook,Tecnologia,2500,3735.77,
+239,,2023,1,43,Cliente 42,Sul,Mouse,Acessórios,50,73.34,3.0
+240,,2023,2,21,cliente 48,Nordeste,Teclado,Acessorios,120,186.97,5.0
+241,2023-10-02,2023,10,46,Cliente 14,Nordeste,Headset,Acessórios,300,510.27,
+242,,2023,10,23,cliente 43,Sudeste,Mouse,Acessórios,50,70.54,
+243,2023-01-31,2023,1,17,cliente 23,Nordeste,Teclado,Acessorios,120,205.57,
+244,2023-05-13,2023,5,10,Cliente 18,Norte,Mouse,Acessórios,50,86.38,
+245,2023-08-12,2023,8,39,cliente 31,,Teclado,Acessorios,120,166.3,
+246,2023-08-17,2023,8,4,cliente 57,Nordeste,Headset,Acessórios,300,472.51,2.0
+247,2023-04-05,2023,4,55,cliente 41,Sudeste,Cadeira Gamer,Moveis,1200,2156.04,
+248,,2023,8,25,Cliente 51,Norte,Teclado,Acessorios,120,158.01,5.0
+249,2023-12-13,2023,12,14,Cliente 7,sudeste,Monitor,Tecnologia,900,1556.43,
+250,2023-12-01,2023,12,8,cliente 18,Sul,Teclado,Acessorios,120,172.92,3.0
+251,,2023,5,45,cliente 12,Sul,Mouse,Acessórios,50,66.96,2.0
+252,2023-04-03,2023,4,14,cliente 26,Sudeste,Teclado,Acessorios,120,199.89,5.0
+253,,2023,12,7,cliente 58,,Headset,Acessórios,300,517.97,
+254,2023-03-04,2023,3,31,Cliente 34,sudeste,Headset,Acessórios,300,518.69,
+255,2023-02-20,2023,2,35,cliente 10,Sudeste,Teclado,Acessorios,120,183.14,2.0
+256,2023-10-04,2023,10,35,Cliente 36,Norte,Monitor,Tecnologia,900,1105.96,
+257,2023-12-31,2023,12,23,cliente 14,Sul,Headset,Acessórios,300,517.61,2.0
+258,2023-12-17,2023,12,11,cliente 7,Sudeste,Notebook,Tecnologia,2500,4142.41,4.0
+259,2023-06-14,2023,6,24,Cliente 45,,Mouse,Acessórios,50,82.51,
+260,,2023,2,41,cliente 29,Sudeste,Monitor,Tecnologia,900,1360.07,
+261,2023-02-23,2023,2,3,cliente 40,Nordeste,Headset,Acessórios,300,416.62,
+262,,2023,4,23,Cliente 56,Sul,Teclado,Acessorios,120,182.89,
+263,2023-08-22,2023,8,37,cliente 55,sudeste,Notebook,Tecnologia,2500,4233.17,1.0
+264,2023-09-20,2023,9,43,cliente 48,Sul,Headset,Acessórios,300,499.08,2.0
+265,,2023,8,34,Cliente 33,,Teclado,Acessorios,120,193.76,3.0
+266,2023-07-31,2023,7,6,Cliente 44,Sudeste,Mouse,Acessórios,50,84.12,
+267,,2023,5,14,Cliente 40,Norte,Monitor,Tecnologia,900,1234.55,
+268,2023-03-13,2023,3,60,cliente 21,,Headset,Acessórios,300,448.12,
+269,2023-03-21,2023,3,10,cliente 52,,Mouse,Acessórios,50,62.91,
+270,2023-09-09,2023,9,13,cliente 34,sudeste,Mouse,Acessórios,50,79.55,2.0
+271,,2023,5,37,cliente 18,,Notebook,Tecnologia,2500,4087.63,4.0
+272,,2023,12,7,cliente 60,Sudeste,Notebook,Tecnologia,2500,3636.33,2.0
+273,2023-05-19,2023,5,29,Cliente 20,Sudeste,Cadeira Gamer,Moveis,1200,1788.35,
+274,,2023,1,22,Cliente 31,Nordeste,Teclado,Acessorios,120,195.01,
+275,,2023,9,33,cliente 43,Sudeste,Headset,Acessórios,300,403.15,3.0
+276,,2023,4,2,Cliente 23,Nordeste,Teclado,Acessorios,120,188.21,
+277,2023-09-27,2023,9,39,cliente 46,,Cadeira Gamer,Moveis,1200,1480.58,2.0
+278,2023-12-29,2023,12,14,cliente 6,,Headset,Acessórios,300,481.52,5.0
+279,,2023,9,49,cliente 53,Norte,Mouse,Acessórios,50,83.8,2.0
+280,2023-10-17,2023,10,33,cliente 17,Sul,Notebook,Tecnologia,2500,4060.29,3.0
+281,2023-06-15,2023,6,36,cliente 49,,Headset,Acessórios,300,473.87,5.0
+282,,2023,11,9,cliente 17,Sudeste,Teclado,Acessorios,120,144.24,
+283,,2023,2,14,Cliente 51,,Notebook,Tecnologia,2500,4084.43,5.0
+284,2023-09-03,2023,9,7,cliente 29,Sudeste,Notebook,Tecnologia,2500,3836.51,4.0
+285,,2023,4,58,cliente 47,Sudeste,Headset,Acessórios,300,526.85,
+286,,2023,5,57,Cliente 55,Nordeste,Teclado,Acessorios,120,188.57,5.0
+287,,2023,8,19,Cliente 21,Nordeste,Mouse,Acessórios,50,78.3,3.0
+288,,2023,9,46,Cliente 32,Nordeste,Monitor,Tecnologia,900,1143.1,
+289,,2023,4,47,cliente 29,Sul,Notebook,Tecnologia,2500,3169.2,1.0
+290,2023-09-21,2023,9,36,cliente 49,Sul,Mouse,Acessórios,50,67.57,
+291,,2023,2,8,Cliente 44,sudeste,Notebook,Tecnologia,2500,3543.64,4.0
+292,,2023,9,35,cliente 48,Norte,Monitor,Tecnologia,900,1172.7,
+293,,2023,9,15,cliente 59,sudeste,Mouse,Acessórios,50,76.33,3.0
+294,,2023,6,54,cliente 24,,Headset,Acessórios,300,391.78,
+295,,2023,6,54,Cliente 26,Sudeste,Headset,Acessórios,300,366.45,
+296,,2023,2,30,cliente 21,Sul,Mouse,Acessórios,50,81.43,3.0
+297,,2023,2,45,cliente 37,Nordeste,Cadeira Gamer,Moveis,1200,1985.0,
+298,2023-05-08,2023,5,27,cliente 25,sudeste,Notebook,Tecnologia,2500,3954.22,
+299,2023-03-07,2023,3,11,Cliente 23,Norte,Headset,Acessórios,300,361.28,
+300,2023-10-21,2023,10,5,Cliente 14,Norte,Notebook,Tecnologia,2500,3639.88,1.0
+301,,2023,6,12,cliente 35,Norte,Notebook,Tecnologia,2500,3419.62,
+302,,2023,9,5,Cliente 34,Norte,Teclado,Acessorios,120,150.15,2.0
+303,,2023,12,10,Cliente 59,sudeste,Headset,Acessórios,300,527.28,
+304,2023-02-01,2023,2,55,cliente 54,sudeste,Teclado,Acessorios,120,150.18,
+305,,2023,1,60,Cliente 40,sudeste,Monitor,Tecnologia,900,1293.66,
+306,,2023,10,60,cliente 10,Sudeste,Monitor,Tecnologia,900,1133.72,4.0
+307,2023-08-16,2023,8,7,cliente 47,Nordeste,Mouse,Acessórios,50,70.98,
+308,,2023,9,36,cliente 53,sudeste,Teclado,Acessorios,120,215.47,
+309,2023-05-01,2023,5,41,cliente 45,Sul,Teclado,Acessorios,120,152.49,
+310,,2023,8,7,Cliente 54,Norte,Mouse,Acessórios,50,63.43,5.0
+311,2023-09-25,2023,9,39,Cliente 13,Nordeste,Monitor,Tecnologia,900,1137.07,5.0
+312,2023-09-28,2023,9,6,Cliente 44,sudeste,Mouse,Acessórios,50,63.84,3.0
+313,,2023,10,47,cliente 16,,Headset,Acessórios,300,390.48,3.0
+314,,2023,11,33,cliente 47,Nordeste,Mouse,Acessórios,50,64.51,1.0
+315,,2023,8,55,cliente 27,sudeste,Teclado,Acessorios,120,175.67,4.0
+316,2023-10-18,2023,10,7,cliente 20,Nordeste,Teclado,Acessorios,120,150.07,
+317,,2023,5,21,Cliente 23,Nordeste,Cadeira Gamer,Moveis,1200,1677.02,2.0
+318,,2023,9,18,Cliente 37,sudeste,Cadeira Gamer,Moveis,1200,1948.65,5.0
+319,,2023,11,44,cliente 56,Sul,Teclado,Acessorios,120,191.63,2.0
+320,,2023,5,22,cliente 32,Nordeste,Headset,Acessórios,300,527.33,
+321,,2023,4,45,Cliente 10,Norte,Cadeira Gamer,Moveis,1200,1530.51,1.0
+322,,2023,8,20,cliente 57,sudeste,Teclado,Acessorios,120,159.27,4.0
+323,2023-05-21,2023,5,32,cliente 30,,Headset,Acessórios,300,434.26,5.0
+324,2023-11-01,2023,11,55,cliente 60,,Teclado,Acessorios,120,199.43,
+325,2023-10-20,2023,10,3,cliente 8,Sudeste,Teclado,Acessorios,120,190.62,
+326,2023-09-11,2023,9,13,Cliente 40,Sudeste,Teclado,Acessorios,120,160.51,
+327,2023-09-30,2023,9,7,Cliente 41,,Headset,Acessórios,300,377.68,4.0
+328,,2023,11,17,cliente 24,Sul,Mouse,Acessórios,50,82.83,
+329,2023-02-24,2023,2,43,cliente 41,sudeste,Mouse,Acessórios,50,65.18,3.0
+330,,2023,1,50,Cliente 36,sudeste,Mouse,Acessórios,50,69.09,
+331,2023-04-30,2023,4,36,Cliente 18,Nordeste,Notebook,Tecnologia,2500,4243.93,
+332,,2023,10,13,cliente 13,Norte,Mouse,Acessórios,50,72.64,3.0
+333,,2023,7,37,Cliente 55,Norte,Teclado,Acessorios,120,195.98,3.0
+334,,2023,3,7,Cliente 21,Nordeste,Mouse,Acessórios,50,60.13,
+335,,2023,1,30,Cliente 23,,Teclado,Acessorios,120,183.52,3.0
+336,2023-05-04,2023,5,41,Cliente 8,Norte,Monitor,Tecnologia,900,1331.89,1.0
+337,2023-10-23,2023,10,5,cliente 41,sudeste,Monitor,Tecnologia,900,1469.54,4.0
+338,,2023,5,8,cliente 34,Norte,Teclado,Acessorios,120,188.97,5.0
+339,,2023,1,48,Cliente 55,,Teclado,Acessorios,120,158.36,
+340,,2023,6,47,Cliente 15,Sudeste,Cadeira Gamer,Moveis,1200,2068.06,
+341,2023-10-05,2023,10,25,cliente 17,Nordeste,Monitor,Tecnologia,900,1186.79,
+342,,2023,6,35,cliente 59,Nordeste,Monitor,Tecnologia,900,1340.6,4.0
+343,2023-12-08,2023,12,20,cliente 28,Norte,Cadeira Gamer,Moveis,1200,1455.71,5.0
+344,2023-01-29,2023,1,59,cliente 8,Sul,Notebook,Tecnologia,2500,3207.21,5.0
+345,2023-12-26,2023,12,36,Cliente 44,Sudeste,Mouse,Acessórios,50,80.65,5.0
+346,,2023,6,29,Cliente 34,Nordeste,Headset,Acessórios,300,501.47,
+347,,2023,4,5,cliente 50,,Notebook,Tecnologia,2500,4322.42,
+348,,2023,10,36,Cliente 11,,Headset,Acessórios,300,404.83,3.0
+349,,2023,12,11,cliente 3,,Notebook,Tecnologia,2500,3988.16,5.0
+350,2023-03-12,2023,3,19,Cliente 53,,Monitor,Tecnologia,900,1089.84,
+351,2023-10-05,2023,10,56,Cliente 49,Sul,Headset,Acessórios,300,414.7,
+352,2023-06-12,2023,6,59,Cliente 52,Sudeste,Teclado,Acessorios,120,153.51,1.0
+353,2023-07-23,2023,7,11,Cliente 24,Nordeste,Headset,Acessórios,300,519.82,
+354,2023-11-29,2023,11,1,Cliente 42,Norte,Cadeira Gamer,Moveis,1200,1614.3,
+355,2023-08-13,2023,8,14,cliente 54,Nordeste,Teclado,Acessorios,120,172.43,
+356,,2023,4,26,Cliente 13,Norte,Notebook,Tecnologia,2500,3591.19,
+357,2023-07-17,2023,7,35,cliente 56,Norte,Mouse,Acessórios,50,79.38,
+358,,2023,8,5,Cliente 4,,Notebook,Tecnologia,2500,3381.23,
+359,,2023,7,54,Cliente 21,Nordeste,Mouse,Acessórios,50,89.68,5.0
+360,,2023,12,17,cliente 8,Sul,Teclado,Acessorios,120,203.35,2.0
+361,,2023,10,52,cliente 49,sudeste,Monitor,Tecnologia,900,1394.36,
+362,,2023,7,51,Cliente 15,Sul,Mouse,Acessórios,50,74.99,2.0
+363,2023-11-05,2023,11,23,cliente 31,Sul,Notebook,Tecnologia,2500,3320.37,3.0
+364,2023-05-04,2023,5,13,cliente 12,Nordeste,Cadeira Gamer,Moveis,1200,2081.94,2.0
+365,,2023,2,16,cliente 29,Norte,Teclado,Acessorios,120,178.4,5.0
+366,,2023,1,18,Cliente 3,sudeste,Monitor,Tecnologia,900,1216.78,
+367,2023-06-11,2023,6,23,Cliente 44,Sudeste,Monitor,Tecnologia,900,1274.58,4.0
+368,,2023,7,19,cliente 6,Sudeste,Mouse,Acessórios,50,89.91,2.0
+369,2023-07-17,2023,7,10,Cliente 2,Nordeste,Teclado,Acessorios,120,209.47,
+370,,2023,5,11,Cliente 28,Sul,Monitor,Tecnologia,900,1575.52,1.0
+371,2023-11-25,2023,11,32,Cliente 44,sudeste,Notebook,Tecnologia,2500,4320.61,
+372,,2023,11,37,cliente 39,sudeste,Cadeira Gamer,Moveis,1200,1868.74,5.0
+373,,2023,8,17,cliente 30,Nordeste,Mouse,Acessórios,50,78.77,4.0
+374,2023-05-27,2023,5,18,cliente 44,,Mouse,Acessórios,50,72.27,1.0
+375,,2023,1,57,cliente 19,Sul,Mouse,Acessórios,50,63.63,4.0
+376,,2023,2,33,Cliente 4,,Cadeira Gamer,Moveis,1200,1630.95,
+377,2023-09-29,2023,9,18,cliente 46,Sul,Teclado,Acessorios,120,202.61,
+378,2023-03-20,2023,3,50,cliente 48,Norte,Headset,Acessórios,300,369.49,3.0
+379,2023-11-14,2023,11,26,cliente 48,,Notebook,Tecnologia,2500,3816.3,
+380,,2023,4,19,Cliente 9,Nordeste,Headset,Acessórios,300,446.53,
+381,2023-12-25,2023,12,44,cliente 57,Sul,Cadeira Gamer,Moveis,1200,1714.27,
+382,,2023,5,38,cliente 41,Sudeste,Teclado,Acessorios,120,145.02,5.0
+383,2023-06-19,2023,6,23,cliente 17,Sul,Headset,Acessórios,300,492.44,
+384,2023-01-22,2023,1,47,cliente 39,Norte,Mouse,Acessórios,50,86.82,
+385,,2023,9,20,cliente 15,,Monitor,Tecnologia,900,1616.96,
+386,,2023,2,15,Cliente 51,Sudeste,Mouse,Acessórios,50,86.24,
+387,2023-11-30,2023,11,40,cliente 35,Sul,Mouse,Acessórios,50,63.55,
+388,2023-11-27,2023,11,9,Cliente 39,Sudeste,Mouse,Acessórios,50,81.95,2.0
+389,,2023,1,60,cliente 57,sudeste,Notebook,Tecnologia,2500,3173.62,
+390,,2023,2,12,Cliente 9,Nordeste,Headset,Acessórios,300,485.29,1.0
+391,2023-11-10,2023,11,35,Cliente 32,sudeste,Mouse,Acessórios,50,85.95,
+392,,2023,10,39,cliente 4,,Headset,Acessórios,300,450.98,3.0
+393,2023-03-18,2023,3,26,Cliente 48,,Teclado,Acessorios,120,162.97,5.0
+394,2023-03-06,2023,3,11,cliente 31,,Teclado,Acessorios,120,181.28,
+395,2023-11-28,2023,11,52,cliente 11,Nordeste,Teclado,Acessorios,120,191.54,1.0
+396,,2023,9,33,Cliente 20,Sudeste,Cadeira Gamer,Moveis,1200,1636.32,2.0
+397,2023-11-10,2023,11,52,cliente 1,Sudeste,Mouse,Acessórios,50,62.63,
+398,,2023,6,36,cliente 59,Sudeste,Cadeira Gamer,Moveis,1200,2002.02,
+399,2023-02-20,2023,2,28,Cliente 23,Norte,Monitor,Tecnologia,900,1267.1,
+400,,2023,8,42,Cliente 5,,Teclado,Acessorios,120,158.18,1.0
